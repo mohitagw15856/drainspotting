@@ -1,0 +1,30 @@
+{
+  "name": "drainspotting",
+  "version": "0.1.0",
+  "description": "Token profiler for coding agents. Every token pays rent — find out who isn't paying theirs.",
+  "type": "module",
+  "bin": {
+    "drainspotting": "bin/drainspotting.js",
+    "dspot": "bin/drainspotting.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code",
+    "tokens",
+    "profiler",
+    "llm",
+    "cost",
+    "prompt-cache",
+    "agent",
+    "context-window",
+    "token-optimization"
+  ],
+  "license": "MIT",
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ]
+}
