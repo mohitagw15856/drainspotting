@@ -6,6 +6,8 @@
 npx drainspotting
 ```
 
+<p align="center"><img src="https://raw.githubusercontent.com/mohitagw15856/drainspotting/main/assets/demo.svg" width="780" alt="drainspotting scan output"></p>
+
 No install, no config, no telemetry, no API key. It reads your local Claude Code transcripts (`~/.claude/projects`), never modifies them, and never sends anything anywhere.
 
 ---

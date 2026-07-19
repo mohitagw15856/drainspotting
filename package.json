@@ -22,6 +22,14 @@
     "token-optimization"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohitagw15856/drainspotting.git"
+  },
+  "homepage": "https://github.com/mohitagw15856/drainspotting#readme",
+  "bugs": {
+    "url": "https://github.com/mohitagw15856/drainspotting/issues"
+  },
   "files": [
     "bin",
     "src",

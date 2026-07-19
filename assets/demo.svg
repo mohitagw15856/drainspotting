@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="560" viewBox="0 0 780 560" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+  <defs>
+    <style>
+      .t{fill:#e6edf3}.d{fill:#8b949e}.c{fill:#39c5cf}.y{fill:#d29922}.r{fill:#f85149}.g{fill:#3fb950}.m{fill:#bc8cff}.b{font-weight:700}
+      text{white-space:pre}
+    </style>
+  </defs>
+  <rect width="780" height="560" rx="10" fill="#0d1117" stroke="#21262d"/>
+  <circle cx="24" cy="22" r="6" fill="#f85149"/><circle cx="44" cy="22" r="6" fill="#d29922"/><circle cx="64" cy="22" r="6" fill="#3fb950"/>
+  <text x="330" y="27" class="d">drainspotting</text>
+
+  <text x="28" y="62" class="g">$ <tspan class="t">npx drainspotting</tspan></text>
+
+  <text x="28" y="94" class="t b">drainspotting <tspan class="d" font-weight="400">· every token pays rent</tspan></text>
+  <text x="28" y="112" class="d">────────────────────────────────────────────────────────────────</text>
+  <text x="28" y="130" class="d"><tspan class="t b">9</tspan> sessions · <tspan class="t b">6340</tspan> API turns · all projects</text>
+
+  <text x="28" y="162" class="t b">THE BILL</text>
+  <text x="28" y="182" class="t">cache reads (0.1×)       <tspan class="c">██████████████████████████</tspan>   2.87B</text>
+  <text x="28" y="200" class="t">cache writes (1.25–2×)   <tspan class="y">█</tspan><tspan class="d">░░░░░░░░░░░░░░░░░░░░░░░░░</tspan>  47.25M</text>
+  <text x="28" y="218" class="t">uncached input (1×)      <tspan class="d">░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan>  609.5k</text>
+  <text x="28" y="236" class="t">output (5× input price)  <tspan class="m">█</tspan><tspan class="d">░░░░░░░░░░░░░░░░░░░░░░░░░</tspan>   5.94M</text>
+
+  <text x="28" y="266" class="t">total                  <tspan class="g b">$412</tspan></text>
+  <text x="28" y="284" class="t">without prompt cache   <tspan class="d">$1,890</tspan>  <tspan class="g">(cache saved you $1,478)</tspan></text>
+
+  <text x="28" y="316" class="t b">CACHE HEALTH</text>
+  <text x="28" y="336" class="t">hit rate               <tspan class="g">█████████████████████████</tspan><tspan class="d">░</tspan> <tspan class="g">96%</tspan></text>
+  <text x="28" y="354" class="t">cache busts            <tspan class="r">67 (see doctor)</tspan></text>
+
+  <text x="28" y="386" class="t b">TOP RENT-PAYERS <tspan class="d" font-weight="400">(largest lifetime bill, not largest size)</tspan></text>
+  <text x="28" y="406" class="t"> $57.88  <tspan class="d">[command-output]</tspan> cd            <tspan class="d">213.8k tok, 230×</tspan> <tspan class="y">×114 rent</tspan></text>
+  <text x="28" y="424" class="t"> $43.09  <tspan class="d">[file-read]</tspan> README.md          <tspan class="d">128.9k tok,  91×</tspan> <tspan class="y">×110 rent</tspan></text>
+  <text x="28" y="442" class="t"> $14.64  <tspan class="d">[mcp]</tspan> claude-in-chrome         <tspan class="d">273.2k tok,  30×</tspan> <tspan class="y">×9.4 rent</tspan></text>
+  <text x="28" y="460" class="t"> $13.81  <tspan class="d">[file-read]</tspan> web/gauntlet.html  <tspan class="d"> 16.9k tok,   1×</tspan> <tspan class="y">×82 rent</tspan></text>
+
+  <text x="28" y="492" class="t b">SMELLS  <tspan class="r">$1,580 estimated recoverable</tspan> <tspan class="d" font-weight="400">— run</tspan> <tspan class="c" font-weight="400">drainspotting doctor</tspan></text>
+  <text x="28" y="512" class="t"><tspan class="r">●</tspan> Déjà vu — 101 findings, <tspan class="r">$435</tspan>    <tspan class="r">●</tspan> Re-read — 45 findings, <tspan class="r">$369</tspan></text>
+  <text x="28" y="530" class="t"><tspan class="r">●</tspan> Dead weight — 106, <tspan class="r">$410</tspan>         <tspan class="r">●</tspan> Cache bust — 67, <tspan class="r">$305</tspan></text>
+</svg>
